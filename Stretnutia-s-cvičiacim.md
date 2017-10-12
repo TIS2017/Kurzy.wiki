@@ -1,1 +1,1 @@
-Page pre stretnutia s cvičiacim
+### Zápisnice zo stretnutí s cvičiacim:
