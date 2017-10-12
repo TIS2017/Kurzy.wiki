@@ -1,1 +1,1 @@
-Page pre stretnutia so zadavatelom
+### Zápisnice zo stretnutí so zadávateľom:
