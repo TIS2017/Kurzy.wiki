@@ -1,0 +1,1 @@
+Page pre stretnutia so zadavatelom
