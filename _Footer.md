@@ -1,1 +1,1 @@
-__@Caviar-IT 2017__
+@Caviar-IT 2017
