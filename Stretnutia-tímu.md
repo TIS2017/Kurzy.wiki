@@ -1,1 +1,1 @@
-Page pre nase stretnutia
+### Zápisnice zo stretnutí tímu:
