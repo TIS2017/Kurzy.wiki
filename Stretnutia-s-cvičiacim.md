@@ -4,3 +4,4 @@
 * [Stretnutie s cvičiacim 13.10.2017](https://github.com/TIS2017/Kurzy/wiki/2.-stretnutie-s-cvičiacim-(13.10.2017))
 * [Stretnutie s cvičiacim 20.10.2017](https://github.com/TIS2017/Kurzy/wiki/3.-stretnutie-s-cvičiacim-(20.10.2017))
 * [Stretnutie s cvičiacim 3.11.2017](https://github.com/TIS2017/Kurzy/wiki/4.-stretnutie-s-cvičiacim-(03.11.2017))
+* [Stretnutie s cvičiacim 10.11.2017](https://github.com/TIS2017/Kurzy/wiki/Zapisnica-10.11.2017)
